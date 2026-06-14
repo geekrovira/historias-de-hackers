@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Historias de Hackers 🎭</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ====== MATRIX RAIN CANVAS ====== -->
+  <canvas id="matrixCanvas"></canvas>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <span class="logo">&gt;_ Historias de Hackers</span>
+      <span class="nav-stats"></span>
+    </div>
+  </nav>
+
+  <!-- ====== HERO SECTION ====== -->
+  <header class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">🎭 LEYENDAS DEL CIBERESPACIO</div>
+      <h1 class="glitch" data-text="HISTORIAS DE HACKERS">HISTORIAS DE HACKERS</h1>
+      <p class="hero-sub">
+        20 relatos de los que rompieron las reglas, desafíaron al poder y cambiaron<br/>
+        el curso de la tecnología — para bien o para mal.
+      </p>
+      <button class="btn-start" onclick="scrollToGrid()">
+        <span>🤘 EXPLORAR</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" id="statCount">20</span><span class="stat-label">HISTORIAS</span></div>
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">AÑOS DE HISTORIA</span></div>
+        <div class="stat"><span class="stat-num">∞</span><span class="stat-label">LEGADO</span></div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>DESPLIEGA</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </header>
+
+  <!-- ====== INTRO SECTION ====== -->
+  <section class="intro-section" id="intro">
+    <div class="intro-inner">
+      <div class="intro-terminal">
+        <div class="term-header">
+          <span class="term-dot red"></span>
+          <span class="term-dot yellow"></span>
+          <span class="term-dot green"></span>
+          <span class="term-title">loading.exe</span>
+        </div>
+        <div class="term-body" id="termBody">
+          <span class="term-cursor">█</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== GRID DE HISTORIAS ====== -->
+  <section class="stories-section" id="stories">
+    <div class="section-header">
+      <span class="section-tag">// 20 LEYENDAS</span>
+      <h2>Selecciona un perfil</h2>
+      <p class="section-desc">Cada historia revela algo sobre el poder, la vulnerabilidad y la obsesión.</p>
+    </div>
+    <div class="stories-grid" id="storiesGrid">
+      <!-- Generado por JS -->
+    </div>
+  </section>
+
+  <!-- ====== MODAL DE HISTORIA ====== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-inner">
+        <div class="modal-top">
+          <span class="modal-icon" id="modalIcon">🔐</span>
+          <div>
+            <span class="modal-alias" id="modalAlias"></span>
+            <span class="modal-era" id="modalEra"></span>
+          </div>
+        </div>
+        <h2 class="modal-name" id="modalName"></h2>
+        <div class="modal-tagline" id="modalTagline"></div>
+        <div class="modal-story" id="modalStory"></div>
+        <div class="modal-quote-box">
+          <span class="quote-mark">"</span>
+          <p id="modalQuote"></p>
+        </div>
+        <div class="modal-lesson">
+          <span class="lesson-icon">💡</span>
+          <p id="modalLesson"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== EASTER EGG TERMINAL ====== -->
+  <div class="egg-trigger" id="eggTrigger"></div>
+  <div class="egg-terminal" id="eggTerminal">
+    <div class="egg-header">
+      <span>>_ ACCESS GRANTED</span>
+      <button id="eggClose">&times;</button>
+    </div>
+    <div class="egg-body" id="eggBody">
+      <p>>_ Hola, curioso... 🧐</p>
+      <p>>_ Has encontrado el easter egg.</p>
+      <p class="egg-ascii" id="eggAscii"></p>
+      <p>>_ Recuerda: con gran poder viene gran electricidad.</p>
+      <p class="egg-blink">>>_ SESSION ACTIVE <<</p>
+    </div>
+  </div>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <p>Hecho con &lt;/&gt; por un apasionado del caos digital 🧠</p>
+    <p class="footer-small">"Those who do not understand Unix are condemned to reinvent it, poorly." — Henry Spencer</p>
+  </footer>
+
+  <script src="stories.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
